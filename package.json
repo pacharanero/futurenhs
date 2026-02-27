@@ -45,8 +45,8 @@
 		"*": "prettier --write"
 	},
 	"dependencies": {
-		"gulp": "4.0.2",
+		"gulp": "5.0.1",
 		"husky": "8.0.1",
-		"pm2": "^5.2.0"
+		"pm2": "^6.0.14"
 	}
 }
